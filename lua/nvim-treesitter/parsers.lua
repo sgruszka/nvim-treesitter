@@ -126,7 +126,7 @@ return {
   },
   bpftrace = {
     install_info = {
-      revision = '8269e497af01ef26edea3283bc21ed71ada61f44',
+      revision = 'e7e090546b5f283dcfa9ec819c626857f37fcb6c',
       url = 'https://github.com/sgruszka/tree-sitter-bpftrace',
     },
     tier = 2,
